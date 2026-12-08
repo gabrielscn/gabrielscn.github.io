@@ -1,0 +1,488 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    overscroll-behavior: none;
+    cursor: none;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-family: 'Oswald', sans-serif;
+}
+
+html:not([data-cursor="disabled"]) * {
+    cursor: none !important;
+}
+
+
+
+@font-face {
+    font-family: 'Oswald';
+    /*src: url('Media/FontOgnico/ognico-black_fontlot52ea.otf') format('opentype'); *!*/
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Oswald';
+    /*src: url('Media/FontOgnico/ognico-bold_fontlotd694.otf') format('opentype'); *!*/
+    font-weight: bold;
+    font-style: normal;
+}
+
+body {
+    font-family: 'Oswald', sans-serif;
+}
+
+:root {
+    --bg-color: #191a1e;
+    --panel-bg: #121215;
+    --box-bg: #000000;
+    --text-main: whitesmoke;
+    --text-muted: lightgray;
+    --badge-color: #ffffff;
+    --base-font-size: 16px;
+}
+
+html[data-theme="light"] {
+    --bg-color: #f0f0f0;
+    --panel-bg: #ffffff;
+    --box-bg: #e4e4e4;
+    --text-main: #121215;
+    --text-muted: #444444;
+    --badge-color: #000000;
+}
+
+
+html[data-animations="disabled"] * {
+    transition: none !important;
+    animation: none !important;
+}
+
+
+html[data-scroll="disabled"] .SectionRight {
+    scroll-behavior: auto !important;
+}
+
+html[data-autoplay="disabled"] .PortfolioVideo {
+    display: none;
+}
+
+html[data-cursor="disabled"] * {
+    cursor: auto !important;
+}
+
+html[data-cursor="disabled"] .curzr {
+    display: none !important;
+}
+
+html {
+    font-size: var(--base-font-size);
+}
+
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-size: var(--base-font-size);
+}
+
+.PText2
+{
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    line-height:1.5;
+    margin: 0;
+}
+
+.PText
+{
+    color: var(--text-main);
+    font-size: 1.0rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.PTitle2
+{
+    color: var(--text-main);
+    font-size: 1.55rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.PTitle
+{
+    font-size: 2.0rem;
+    font-weight: bold;
+    margin:0;
+    color: var(--text-main);
+    padding-bottom: 10px;
+}
+
+
+
+.Main {
+    display: flex;
+    height: 100dvh;
+    position: relative;
+    overflow: hidden;
+    overscroll-behavior: none;
+}
+
+.badge-html {
+    border-color: rgb(215 7 1 / 0.47);
+}
+@media (hover: hover) {
+    .badge-html:hover {
+        border-color: rgb(255 5 5);
+        box-shadow: 0 4px 12px rgb(215 7 1 / 0.47);
+    }
+}
+
+.badge-css {
+    border-color: rgb(0 41 191 / 0.47);
+}
+@media (hover: hover) {
+    .badge-css:hover {
+        border-color: rgb(1 87 234);
+        box-shadow: 0 4px 12px rgb(0 41 191 / 0.47);
+    }
+}
+
+.badge-firefox {
+    border-color: rgb(185, 51, 225);
+}
+@media (hover: hover) {
+    .badge-firefox:hover {
+        border-color: rgb(215, 51, 235);
+        box-shadow: 0 4px 12px rgb(185, 51, 225);
+    }
+}
+
+
+.badge-adaptive {
+    border-color: var(--text-main);
+    --cursor-color: var(--text-muted);
+}
+
+@media (hover: hover) {
+    .badge-adaptive:hover {
+        box-shadow: 0 4px 12px var(--text-muted);
+    }
+}
+
+
+.badge-gen {
+    border-color: rgb(0 0 0);
+    --cursor-color: #191a1e;
+}
+
+@media (hover: hover) {
+    .badge-gen:hover {
+        border-color: rgb(00 0 0);
+        box-shadow: 0 4px 12px rgb(00 0 0);
+    }
+}
+
+.badge-java   { --brand: 231, 111, 0; }
+.badge-csharp { --brand: 155, 79, 150; }
+.badge-ts     { --brand: 49, 120, 198; }
+.badge-bash   { --brand: 78, 170, 37; }
+.badge-dotnet { --brand: 81, 43, 212; }
+.badge-linux  { --brand: 252, 198, 36; }
+.badge-aws    { --brand: 255, 153, 0; }
+.badge-docker { --brand: 36, 150, 237; }
+
+.badge-java, .badge-csharp, .badge-ts, .badge-bash,
+.badge-dotnet, .badge-linux, .badge-aws, .badge-docker {
+    border-color: rgba(var(--brand), 0.45);
+}
+
+@media (hover: hover) {
+    .badge-java:hover, .badge-csharp:hover, .badge-ts:hover, .badge-bash:hover,
+    .badge-dotnet:hover, .badge-linux:hover, .badge-aws:hover, .badge-docker:hover {
+        border-color: rgba(var(--brand), 1);
+        box-shadow: 0 4px 12px rgba(var(--brand), 0.35);
+    }
+}
+
+/* modo de bordas sólidas */
+html[data-borders="solid"] body .TechBadge.badge-java,
+html[data-borders="solid"] body .TechBadge.badge-csharp,
+html[data-borders="solid"] body .TechBadge.badge-ts,
+html[data-borders="solid"] body .TechBadge.badge-bash,
+html[data-borders="solid"] body .TechBadge.badge-dotnet,
+html[data-borders="solid"] body .TechBadge.badge-linux,
+html[data-borders="solid"] body .TechBadge.badge-aws,
+html[data-borders="solid"] body .TechBadge.badge-docker {
+    border-color: rgba(var(--brand), 1) !important;
+}
+
+html[data-theme="light"] .badge-gen {
+    --cursor-color: rgba(0 0 0);
+}
+
+
+.DividerSolid {
+    border: none;
+    height: 1px;
+    background-color: var(--box-bg);
+    width: 100%;
+    margin: 15px 0;
+}
+
+.DividerThick {
+    border: none;
+    height: 3px;
+    background-color: var(--box-bg);
+    border-radius: 2px;
+    width: 100%;
+    margin: 15px 0;
+}
+
+.DividerDashed {
+    border: none;
+    border-top: 2px dashed var(--box-bg);
+    width: 100%;
+    margin: 15px 0;
+    background-color: transparent;
+}
+
+.DividerGradient {
+    border: none;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--text-muted), transparent);
+    width: 100%;
+    margin: 20px 0;
+    opacity: 0.3;
+}
+
+.CustomIcon {
+    width: 1.2em;
+    height: 1.2em;
+    background-color: currentColor;
+    -webkit-mask-image: var(--icon-url);
+    -webkit-mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-image: var(--icon-url);
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+
+    display: inline-block;
+}
+
+
+html[data-theme="light"] .LinkBadge {
+    color: whitesmoke;
+}
+
+html[data-theme="light"] .TechBadge:hover > * {
+    color: var(--text-main) !important;
+    text-shadow: none;
+}
+
+
+
+html[data-cursor="disabled"] * {
+    cursor: default !important;
+}
+html[data-cursor="disabled"] a,
+html[data-cursor="disabled"] a *,
+html[data-cursor="disabled"] button,
+html[data-cursor="disabled"] button *,
+html[data-cursor="disabled"] select,
+html[data-cursor="disabled"] .TechBadge,
+html[data-cursor="disabled"] .ToolTop {
+    cursor: pointer !important;
+}
+
+html[data-hover="disabled"] * {
+    transform: none !important;
+    box-shadow: none !important;
+    transition: none !important;
+}
+html[data-hover="disabled"] .TechBadge::after {
+    display: none !important;
+}
+
+html[data-colorblind="protanopia"] { filter: url('#protanopia'); }
+html[data-colorblind="protanomaly"] { filter: url('#protanomaly'); }
+html[data-colorblind="deuteranopia"] { filter: url('#deuteranopia'); }
+html[data-colorblind="deuteranomaly"] { filter: url('#deuteranomaly'); }
+
+html[data-lefty="true"] .Main {
+    flex-direction: row-reverse;
+}
+html[data-lefty="true"] .SectionLeft {
+    border-right: none;
+    border-left: 2px solid white;
+}
+html[data-lefty="true"] .TableOfContents {
+    left: auto;
+    right: 340px;
+}
+html[data-lefty="true"] .TocLink {
+    flex-direction: row-reverse;
+}
+html[data-lefty="true"] .TocText {
+    transform: translateX(10px);
+}
+
+.TechBadge.badge-highlight:hover > * {
+    color: var(--bg-color) !important;
+    text-shadow: none !important;
+}
+
+
+
+html[data-cursor="disabled"] * { cursor: default !important; }
+html[data-cursor="disabled"] a,
+html[data-cursor="disabled"] a *,
+html[data-cursor="disabled"] button,
+html[data-cursor="disabled"] button *,
+html[data-cursor="disabled"] select,
+html[data-cursor="disabled"] .TechBadge,
+html[data-cursor="disabled"] .ToolTop {
+    cursor: pointer !important;
+}
+
+
+html[data-hover="disabled"] *:not(.curzr):not(.circle):not(.dot) {
+    transform: none !important;
+    box-shadow: none !important;
+    transition: none !important;
+}
+html[data-hover="disabled"] .TechBadge::after { display: none !important; }
+
+
+html[data-theme="light"] .TechBadge.badge-highlight:hover > * {
+    color: var(--bg-color) !important;
+    text-shadow: none !important;
+}
+
+
+html[data-colorblind="protanopia"] .badge-rust, html[data-colorblind="deuteranopia"] .badge-rust,
+html[data-colorblind="protanomaly"] .badge-rust, html[data-colorblind="deuteranomaly"] .badge-rust {
+    border-color: rgba(212, 175, 55, 0.4) !important;
+    --cursor-color: rgba(212, 175, 55, 0.7) !important;
+}
+html[data-colorblind="protanopia"] .badge-html, html[data-colorblind="deuteranopia"] .badge-html,
+html[data-colorblind="protanomaly"] .badge-html, html[data-colorblind="deuteranomaly"] .badge-html {
+    border-color: rgba(0, 85, 255, 0.4) !important;
+    --cursor-color: rgba(0, 85, 255, 0.7) !important;
+}
+html[data-colorblind="protanopia"] .TechBadge:hover, html[data-colorblind="deuteranopia"] .TechBadge:hover,
+html[data-colorblind="protanomaly"] .TechBadge:hover, html[data-colorblind="deuteranomaly"] .TechBadge:hover {
+    border-color: var(--cursor-color) !important;
+}
+
+html[data-lefty="true"] .Main { flex-direction: row-reverse; }
+html[data-lefty="true"] .SectionLeft { border-right: none; border-left: 2px solid white; }
+html[data-lefty="true"] .TableOfContents { left: auto; right: 340px; }
+html[data-lefty="true"] .TocLink { flex-direction: row-reverse; }
+html[data-lefty="true"] .TocText { transform: translateX(10px); }
+html[data-lefty="true"] .SettingItem { flex-direction: row-reverse; text-align: right; }
+html[data-lefty="true"] .SettingInfo { align-items: flex-end; }
+
+html[data-font="sans-serif"] body { font-family: system-ui, -apple-system, sans-serif !important; }
+html[data-font="serif"] body { font-family: Georgia, "Times New Roman", serif !important; }
+html[data-font="dyslexic"] body { font-family: "Comic Sans MS", "Trebuchet MS", sans-serif !important; }
+
+html[data-spacing="true"] body,
+html[data-spacing="true"] p,
+html[data-spacing="true"] span,
+html[data-spacing="true"] a {
+    line-height: 2 !important;
+    letter-spacing: 0.1em !important;
+    word-spacing: 0.2em !important;
+}
+
+html[data-hover="disabled"] .TechBadge,
+html[data-hover="disabled"] .LinkBadge,
+html[data-hover="disabled"] .BentoTile,
+html[data-hover="disabled"] .SoftwareCard,
+html[data-hover="disabled"] .CompactRow,
+html[data-hover="disabled"] .CarouselBtn,
+html[data-hover="disabled"] .DropBtn,
+html[data-hover="disabled"] .SettingBtn {
+    transform: none !important;
+    box-shadow: none !important;
+    transition: none !important;
+}
+html[data-hover="disabled"] .TechBadge::after { display: none !important; }
+
+html {
+    --text-spacing: 1;
+}
+body, p, span, a, h1, h2, h3, div {
+    line-height: calc(1.6 * var(--text-spacing)) !important;
+    letter-spacing: calc((var(--text-spacing) - 1) * 0.05em) !important;
+    word-spacing: calc((var(--text-spacing) - 1) * 0.1em) !important;
+}
+
+.badge-status {
+    /*border-color: rgba(212, 175, 55, 0.8) !important;*/
+    border-color: rgba(18, 221, 0, 0.8) !important;
+    /*border-color: rgb(198 0 0) !important;*/
+
+    /*box-shadow: 0 4px 12px rgba(212, 175, 55, 0.15);*/
+    box-shadow: 0 4px 12px rgb(16 185 0 / 0.2);
+    /*box-shadow: 0 4px 12px rgb(70 2 1 / 0.47);*/
+
+}
+
+@media (hover: hover) {
+    .badge-status:hover {
+        border-color: rgba(18, 221, 0, 0.8) !important;
+        box-shadow: 0 4px 12px rgb(16 185 0 / 0.2);
+
+        /*border-color: rgba(212, 175, 55, 0.8) !important;*/
+        /*box-shadow: 0 4px 12px rgba(212, 175, 55, 0.15);*/
+
+        /*border-color: rgb(198 0 0) !important;*/
+        /*box-shadow: 0 4px 12px rgb(70 2 1 / 0.47);*/
+
+    }
+}
+
+.StatusDot {
+    width: 8px;
+    height: 8px;
+    /*background-color: rgba(212, 175, 55, 1);*/
+    background-color: rgba(18, 221, 0, 0.8);
+    /*background-color: rgb(198 0 0);*/
+
+    border-radius: 50%;
+    display: inline-block;
+    /*box-shadow: 0 0 6px rgba(212, 175, 55, 0.8);*/
+    box-shadow: 0 0 6px rgba(18, 221, 0, 0.8);
+    /*box-shadow: 0 0 6px rgb(198 0 0));*/
+
+}
+
+
+
+html[data-borders="solid"] body .TechBadge.badge-rust { border-color: rgba(222, 165, 132, 1) !important; }
+html[data-borders="solid"] body .TechBadge.badge-godot { border-color: rgba(71, 140, 191, 1) !important; }
+html[data-borders="solid"] body .TechBadge.badge-js { border-color: rgba(247, 223, 30, 1) !important; }
+html[data-borders="solid"] body .TechBadge.badge-flutter { border-color: rgba(69, 209, 253, 1) !important; }
+html[data-borders="solid"] body .TechBadge.badge-python { border-color: rgb(55, 118, 171) !important; }
+html[data-borders="solid"] body .TechBadge.badge-html { border-color: rgb(255, 5, 5) !important; }
+html[data-borders="solid"] body .TechBadge.badge-css { border-color: rgb(1, 87, 234) !important; }
+html[data-borders="solid"] body .TechBadge.badge-firefox { border-color: rgb(215, 51, 235) !important; }
+html[data-borders="solid"] body .TechBadge.badge-adaptive { border-color: var(--text-main) !important; }
+
+html[data-borders="solid"] body .TechBadge {
+    border-width: 1px !important;
+}
+
+html[data-borders="solid"] body .TechBadge[class*="badge-"]:not(.badge-gen):not(.badge-group):not(.badge-solo):not(.badge-thesis) {
+    box-shadow: 0 2px 10px rgba(128, 128, 128, 0.15) !important;
+}

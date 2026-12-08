@@ -1,94 +1,255 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gabriel Soares - Personal Homepage</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriel.dev</title>
+
+    <link rel="stylesheet" href="/CSS/Main.css">
+    <link rel="stylesheet" href="/CSS/Left.css">
+    <link rel="stylesheet" href="/CSS/Right.css">
+    <script src="/JS/GlobalSettings.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="/Media/profileMe.jpg">
+
 </head>
+<body>
 
-<body bgcolor="white" text="black" link="blue" vlink="purple">
-<div class="header">
-    <img src="Photo.jpg" alt="My photo" class="profile-photo">
-    <h1>Gabriel Soares Cardoso Neto</h1>
-</div>
+<main class="Main">
+
+    <div class="curzr" hidden>
+        <div class="circle">
+            <span class="cursor-text" style="display: none; color: white; font-size: 14px; font-weight: bold; white-space: nowrap;"></span>
+        </div>
+        <div class="dot"></div>
+    </div>
+
+    <div class="ProgressContainer">
+        <div class="ProgressBar" id="scroll-progress"></div>
+    </div>
+
+    <section id="red-panel" class="SectionLeft">
+        <div class="DivIcon">
+            <div class="DivIconTop">
+                <div class="DivIconImage">
+                    <img src="/Media/profileMe.jpg" alt="Profile Picture" class="ProfileImg">
+                </div>
+                <div class="DivIconText">
+                    <span>Gabriel.dev</span>
+                </div>
+            </div>
+
+            <div style="display: flex; gap: 10px; width: 100%; box-sizing: border-box;">
+            
+                <button id="desktop-theme-btn" class="DesktopSettings" style="gap: 10px; display: flex; flex-grow: 2; padding: 10px 15px; border: none; min-width: 20%; align-items: center; justify-content: center;">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="DivGuide">
+            <a class="AGuide active-page" href="/">Home</a>
+        </div>
+
+        <div class="DivContact">
+            <p class="PText" style="margin-bottom: 0">Contact</p>
+            <hr class="LineDivider">
+            <a class="ALink" href="mailto:gnetosoares@gmail.com" data-cursor-text="Send Email" data-cursor-icon="fa-envelope">Email</a>
+            <a class="ALink" data-cursor-text="Visit" data-cursor-icon="fa-brands fa-linkedin" href="https://www.linkedin.com/in/gabriel-soares-cardoso-neto-2a6b6a1a0/" target="_blank" >LinkedIn</a>
+            <a class="ALink" data-cursor-text="Visit" data-cursor-icon="fa-brands fa-twitter " href="https://x.com/GabrielDotDev" target="_blank">Twitter (X)</a>
+        </div>
+
+    </section>
+
+    <section class="SectionRight">
+        <div class="BentoGrid">
+            <div class="BentoTile BentoWide">
+                <p class="PTitle">Hi, I'm Gabriel Soares.</p>
+                <p class="PText" style="font-size: 1.15rem;">
+                    A software engineer & artist based in Curitiba, Paraná, Brazil.
+                    I build software, computers & systems focused on customizability, accessibility, and intuitive design.
+                    My interests are heavily rooted in distributed systems, Game tools, Mathematics, & Physics.
+                </p>
+            </div>
+
+            <div class="BentoTile">
+                <p class="PTitle2">Status</p>
+                <p id="Curitiba-time" class="DivTime" style="margin: 0; color: var(--text-main);">Loading time...</p>
+
+                <div class="TechBadge badge-status" style="width: fit-content; margin-top: 10px;">
+                    <span class="StatusDot"></span>
+                    <span>Available</span>
+                </div>
+
+                <p class="PText2" style="margin-top: auto;">B.Sc. Computer Science & Software Developer</p>
+            </div>
+
+            <div class="BentoTile BentoTall">
+                <p class="PTitle2">Core Stack</p>
+
+                <p class="PText2" style="font-weight: bold; margin-bottom: 5px;">Languages</p>
+                <div class="CoreStackList">
+                    <div class="TechBadge badge-java" style="--cursor-color: rgba(231, 111, 0, 0.7);">
+                        <i class="fa-brands fa-java"></i><span>Java</span>
+                    </div>
+                    <div class="TechBadge badge-csharp" style="--cursor-color: rgba(155, 79, 150, 0.7);">
+                        <span class="CustomIcon" style="--icon-url: url('/Media/csharp.svg');"></span>
+                        <span>C#</span>
+                    </div>
+                    <div class="TechBadge badge-ts" style="--cursor-color: rgba(49, 120, 198, 0.7);">
+                        <span class="CustomIcon" style="--icon-url: url('/Media/typescript.svg');"></span>
+                        <span>TypeScript</span>
+                    </div>
+                    <div class="TechBadge badge-bash" style="--cursor-color: rgba(78, 170, 37, 0.7);">
+                        <i class="fa-solid fa-terminal"></i><span>Bash</span>
+                    </div>
+                </div>
+
+                <hr class="DividerDashed">
+
+                <p class="PText2" style="font-weight: bold; margin-bottom: 5px;">Platforms &amp; Tools</p>
+                <div class="CoreStackList">
+                    <div class="TechBadge badge-dotnet" style="--cursor-color: rgba(81, 43, 212, 0.7);">
+                        <span class="CustomIcon" style="--icon-url: url('/Media/dotnet.svg');"></span>
+                        <span>.NET</span>
+                    </div>
+                    <div class="TechBadge badge-linux" style="--cursor-color: rgba(252, 198, 36, 0.7);">
+                        <i class="fa-brands fa-linux"></i><span>Linux</span>
+                    </div>
+                    <div class="TechBadge badge-aws" style="--cursor-color: rgba(255, 153, 0, 0.7);">
+                        <i class="fa-brands fa-aws"></i><span>AWS</span>
+                    </div>
+                    <div class="TechBadge badge-docker" style="--cursor-color: rgba(36, 150, 237, 0.7);">
+                        <i class="fa-brands fa-docker"></i><span>Docker</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="BentoTile BentoWide" style="padding: 0;">
+                <div class="CarouselWrapper" id="home-carousel">
+
+                    <div class="CarouselTrack">
+                        <div class="CarouselSlide">
+                            <a href="https://github.com/gabrielscn/movies-backend" target="_blank" rel="noopener noreferrer" data-cursor-text="View Project" data-cursor-icon="fa-solid fa-code" style="display: flex; width: 100%; text-decoration: none;">
+                                <div style="width: 50%; background-color: var(--box-bg);"></div>
+                                <div style="width: 50%; padding: 24px 40px; display: flex; flex-direction: column; justify-content: center;">
+                                    <p class="PTitle2">Movies Backend API</p>
+                                    <p class="PText2" style="margin-bottom: 15px;">REST API for managing movies and reviews with layered architecture and MongoDB persistence.</p>
+                                    <div class="DivTechStack">
+                                        <div class="TechBadge badge-java" style="--cursor-color: rgba(237, 139, 0, 1);"><i class="fa-brands fa-java"></i><span>Java</span></div>
+                                        <div class="TechBadge badge-spring" style="--cursor-color: rgba(109, 179, 63, 1);"><i class="fa-solid fa-leaf"></i><span>Spring Boot</span></div>
+                                        <div class="TechBadge badge-mongo" style="--cursor-color: rgba(71, 162, 72, 1);"><i class="fa-solid fa-database"></i><span>MongoDB</span></div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="CarouselSlide">
+                            <a href="https://github.com/gabrielscn/FGC-online-players" target="_blank" rel="noopener noreferrer" data-cursor-text="View Project" data-cursor-icon="fa-solid fa-code" style="display: flex; width: 100%; text-decoration: none;">
+                                <div style="width: 50%; background-color: var(--box-bg);"></div>
+                                <div style="width: 50%; padding: 24px 40px; display: flex; flex-direction: column; justify-content: center;">
+                                    <p class="PTitle2">TEKKEN 8 — Online Players</p>
+                                    <p class="PText2" style="margin-bottom: 15px;">Live concurrent player tracker for Tekken 8 powered by the Steam Web API with automatic hourly refresh.</p>
+                                    <div class="DivTechStack">
+                                        <div class="TechBadge badge-react" style="--cursor-color: rgba(97, 218, 251, 1);"><i class="fa-brands fa-react"></i><span>React</span></div>
+                                        <div class="TechBadge badge-js" style="--cursor-color: rgba(247, 223, 30, 1);"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+                                        <div class="TechBadge badge-vite" style="--cursor-color: rgba(100, 108, 255, 1);"><i class="fa-solid fa-bolt"></i><span>Vite</span></div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="CarouselSlide">
+                            <a href="https://github.com/gabrielscn/poke-cli" target="_blank" rel="noopener noreferrer" data-cursor-text="View Project" data-cursor-icon="fa-solid fa-code" style="display: flex; width: 100%; text-decoration: none;">
+                                <div style="width: 50%; background-color: var(--box-bg);"></div>
+                                <div style="width: 50%; padding: 24px 40px; display: flex; flex-direction: column; justify-content: center;">
+                                    <p class="PTitle2">poke-cli</p>
+                                    <p class="PText2" style="margin-bottom: 15px;">Interactive CLI tool that prompts for a Pokémon name and returns 5 moves via the Pokémon API.</p>
+                                    <div class="DivTechStack">
+                                        <div class="TechBadge badge-node" style="--cursor-color: rgba(104, 160, 99, 1);"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
+                                        <div class="TechBadge badge-js" style="--cursor-color: rgba(247, 223, 30, 1);"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+                                        <div class="TechBadge badge-docker" style="--cursor-color: rgba(36, 150, 237, 1);"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <button class="CarouselBtn prev" data-cursor-text="Previous" data-cursor-icon="fa-arrow-left"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="CarouselBtn next" data-cursor-text="Next" data-cursor-icon="fa-arrow-right"><i class="fa-solid fa-chevron-right"></i></button>
+
+                    <div class="CarouselDots">
+                        <span class="Dot active" data-index="0"></span>
+                        <span class="Dot" data-index="1"></span>
+                        <span class="Dot" data-index="2"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="BentoTile">
+                <p class="PTitle2">Elsewhere</p>
+                <div class="LinkStack" style="margin-top: auto;">
+                    <a href="https://github.com/gabrielscn" target="_blank" class="LinkBadge" data-cursor-text="Visit GitHub" data-cursor-icon="fa-brands fa-github">
+                        <div class="LinkBadgeLeft"><i class="fa-brands fa-github" style="font-size: 1.2rem;"></i> GitHub</div>
+                    </a>
+                    <a href="https://www.instagram.com/gabrielscn04/" target="_blank" class="LinkBadge" data-cursor-text="Visit Instagram" data-cursor-icon="fa-brands fa-instagram">
+                        <div class="LinkBadgeLeft"><i class="fa-brands fa-instagram" style="font-size: 1.2rem;"></i> Instagram</div>
+                    </a>
+                    <a href="https://leetcode.com/u/TaigaDev/" target="_blank" class="LinkBadge" data-cursor-text="Visit LeetCode" data-cursor-icon="fa-solid fa-code">
+                        <div class="LinkBadgeLeft"><i class="fa-solid fa-code" style="font-size: 1.2rem;"></i> LeetCode</div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="BentoTile" style="background-color: var(--text-main);">
+                <a href="https://github.com/gabrielscn" data-cursor-text="View All" data-cursor-icon="fa-briefcase" style="text-decoration: none; color: var(--bg-color); height: 100%; display: flex; flex-direction: column; justify-content: space-between;">
+                    <p class="PTitle2" style="color: var(--bg-color);">My activities Record</p>
+                    <i class="fa-solid fa-arrow-right" style="font-size: 1.5rem; align-self: flex-end;"></i>
+                </a>
+            </div>
+
+            <div class="BentoSplit">
+
+                <div class="BentoTile">
+                    <p class="PTitle">Currently exploring</p>
+                    <p class="PText" style="font-size: 1.15rem;">
+                        Lately, I've been diving deep into system design and experimenting with 3d modeling and graphics programming to explore the intersection
+                        of art, math and software.
+                    </p>
+                </div>
+
+                <div class="BentoTile">
+                    <p class="PTitle">Philosophy</p>
+                    <p class="PText" style="font-size: 1.15rem;">
+                        I believe that computational systems should be designed with the user in mind,
+                        prioritizing their needs and preferences. I strive to create software that is not only functional
+                        but also intuitive and user-friendly. By embracing free and open-source software,
+                        I aim to empower users with the freedom to customize and adapt their tools to suit their unique requirements.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="DivBottom">
+
+        </div>
+    </section>
+
+    <div class="DivMenuWrapper">
+        <button id="green-btn" class="DivMenuToggle">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <button id="mobile-theme-btn" class="DivMenuTheme">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+
+    </div>
+
+</main>
 
 
-<p>
-Bachelor's Degree in Computer Science (UFPI)<br>
-Universidade Federal do Piaui<br>
-Email: gnetosoares@gmail.com
-<a href="mailto:gnetosoares@gmail.com">gnetosoares@gmail.com</a>
-</p>
-
-<hr>
-
-<h2>About</h2>
-
-<p>
-Welcome to my personal homepage. I work in the areas of web development and software engineering.
-I like to combine my passion of programming and gaming
-</p>
-
-<h2>Research Interests</h2>
-
-<ul>
-<li>Programming Languages</li>
-<li>Browsers</li>
-<li>Back End development</li>
-<li>Operating system</li>
-</ul>
-
-<h2>Technologies</h2>
-
-<ul>
-<li>Nodejs</li>
-<li>Spring Boot</li>
-<li>Typescript</li>
-<li>React</li>
-<li>Java</li>
-<li>Python</li>
-<li>Sql</li>
-</ul>
-
-<h2>Languages</h2>
-
-<ul>
-<li>Portuguese - Fluent(speaking,writing and compreension)</li>
-<li>English - Fluent(Speaking, writing and compreension)</li>
-<li>Japanese - Level N4</li>
-</ul>
-
-<h2>Projects</h2>
-
-<ul>
-<li>Full stack apps</a></li>
-<li>Simple assembly projects</a></li>
-</ul>
-
-<h2>Hobbies</h2>
-
-<p>
-    I like to spend my time doing a lot of diverse activities, I like to Play video games <br>
-    I like to practice music on my MIDI keyboard or my acustic guitar <br>
-    As you can see on my insta I also enjoy to practice drawing and painting
-</p>
-
-<h2>Social media</h2>
-
-<p>
-I am <a href="https://github.com/gabrielscn">@gabrielscn</a> on Github<br>
-You can access my <a href="https://www.instagram.com/gabrielscn04/">Instagram</a><br>
-My Email is gnetosoares@gmail.com
-<a href="mailto:gnetosoares@gmail.com">gnetosoares@gmail.com</a> <br>
-Paui, Brazil
-</p>
-
-<hr>
-
-<address>
-Last updated: July 2026
-</address>
-
+<script src="/JS/Main.js"></script>
 </body>
 </html>

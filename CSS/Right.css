@@ -1,0 +1,1579 @@
+
+.SectionRight
+{
+    background-color: var(--bg-color);
+    flex-grow: 1;
+    height: 100%;
+    padding-top:80px;
+    display:block;
+    overscroll-behavior: none;
+    overflow-y:auto;
+    scrollbar-width: thin;
+    scroll-behavior: smooth;
+    scrollbar-color: var(--text-muted) transparent;
+
+}
+
+/* .SectionRight {
+  background-image:
+    linear-gradient(rgba(10, 10, 14, 0.55), rgba(10, 10, 14, 0.55)),
+    url("../assets/fundo.jpg"); 
+  background-size: cover;      
+  background-position: center; 
+  background-repeat: no-repeat;
+}
+
+.SectionRight .BentoGrid {
+  background-color: transparent;
+} */
+
+.SectionRight::-webkit-scrollbar {
+    width: 8px;
+}
+
+.SectionRight::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.SectionRight::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+}
+
+.SectionRight::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+
+
+.DivBottom {
+    height: 400px;
+    width: 100%;
+    background-color: var(--panel-bg);
+    box-shadow: 20px 0 0 var(--panel-bg);
+}
+
+.DivGrid
+{
+    flex-grow: 1;
+    height: auto;
+    margin-bottom: 20px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+    padding:10px;
+    box-sizing:border-box;
+    align-content: start;
+
+}
+
+.DivGrid2
+{
+    flex-grow: 1;
+    height: auto;
+    margin-bottom: 40px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+    padding:20px;
+    box-sizing:border-box;
+    align-content: start;
+
+}
+
+
+
+.DivGridItem
+{
+    height:auto;
+    border-radius:10px;
+
+}
+
+.DivGridItem2
+{
+    border-radius: 10px;
+
+    height: auto;
+
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.DivMedia
+{
+    background-color: var(--panel-bg);
+    aspect-ratio: 16/9;
+    width: 100%;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    position: relative;
+}
+
+.DivText
+{
+    height: auto;
+    padding: 5px 15px 15px 15px;
+    box-sizing: border-box;
+    margin: 0;
+    flex-grow: 1;
+}
+
+.DivText p
+{
+    margin: 0;
+    color: var(--text-main);
+    line-height: 1.5;
+}
+
+.DivMenuWrapper {
+    display: none;
+}
+
+
+.DivMenu {
+    display: none;
+}
+
+
+
+
+.DivDivide
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+}
+
+.DivDivideText {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.DivDivideText .PTitle,
+.DivDivideText .PText {
+    margin: 0;
+}
+
+
+.DivDivide2
+{
+    width:100%;
+    padding-left: 20px;
+    height: auto;
+    box-sizing: border-box;
+
+}
+
+.DivDualWrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.DivIntro
+{
+    width:100%;
+    height:auto;
+    padding: 10px;
+}
+.DivDual {
+    background-color: var(--box-bg);
+    color: var(--text-main);
+    border: 1px solid var(--panel-bg);
+    padding: 5px;
+    border-radius: 8px;
+}
+
+
+
+.DivTime {
+    font-family: monospace;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--text-main);
+}
+
+.PIntro
+{
+    color: var(--text-main);
+    font-size: 20px;
+}
+
+.DivService {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+.DivServiceTab
+{
+    display: flex;
+    flex-direction: column;
+}
+
+.ButtonTab {
+    padding: 24px;
+    border: none;
+    text-align: left;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: opacity 0.2s;
+    box-sizing: border-box;
+
+    background-color: transparent;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    outline: none;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.TabLeftGroup {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.TabTextGroup {
+    display: flex;
+    flex-direction: column;
+
+    color: var(--text-main);
+    font-size: 1.0rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.TabTitle {
+    font-size: 1.6rem;
+}
+
+.TabSubtitle {
+    font-weight: normal;
+    display: none;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    line-height:1.5;
+    margin: 0;
+
+}
+
+.TabTriangle {
+    display: none;
+}
+
+.DivServiceTab.active .TabTriangle {
+    display: block;
+}
+
+.ButtonTab:hover {
+    opacity: 0.9;
+}
+
+.DivTabContent {
+    display: none;
+    padding: 24px;
+}
+
+.DivServiceTab.active .DivTabContent {
+    display: block;
+}
+
+.AProject
+{
+    text-decoration:none;
+}
+
+
+.ProgressContainer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    z-index: 9999;
+    background-color: transparent;
+}
+
+.ProgressBar {
+    height: 100%;
+    width: 0;
+    background-color: var(--text-main);
+    transition: width 0.1s ease-out;
+}
+
+
+.FilterControls {
+    display: flex;
+    gap: 15px;
+    padding: 0 20px 20px 20px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.FilterBtn, .DropBtn, .FilterOption, .SortOption {
+    padding: 10px 20px;
+    background-color: var(--box-bg);
+    color: var(--text-muted);
+    border: 1px solid var(--panel-bg);
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: bold;
+    transition: all 0.2s ease;
+    text-align: left;
+
+    font-size: 1.0rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.FilterBtn:hover, .DropBtn:hover, .FilterOption:hover, .SortOption:hover {
+    background-color: var(--panel-bg);
+    color: var(--text-main);
+}
+
+.FilterGroup, .SortGroup {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.FilterBtn.is-clear {
+    background-color: #8b0000;
+    color: white;
+    border-color: #ff4444;
+}
+.FilterBtn.is-clear:hover {
+    background-color: #a00000;
+}
+
+.Dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.DropContent {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 5px;
+    background-color: var(--box-bg);
+    min-width: 150px;
+    border-radius: 6px;
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.5);
+    z-index: 100;
+    flex-direction: column;
+    overflow: hidden;
+
+    color: var(--text-main);
+    font-size: 1.0rem;
+    line-height: 1.6;
+}
+
+.Dropdown.show .DropContent {
+    display: flex;
+}
+
+.DropContent button {
+    border: none;
+    border-radius: 0;
+    border-bottom: 1px solid var(--panel-bg);
+}
+.DropContent button:last-child {
+    border-bottom: none;
+}
+
+.DropBtn.has-selection {
+    background-color: var(--text-main);
+    color: var(--bg-color);
+}
+
+.FilterBtn.selected, .FilterOption.selected, .SortOption.selected {
+    background-color: var(--text-main);
+    color: var(--bg-color);
+
+}
+
+.portfolio-item.hidden {
+    display: none;
+}
+
+
+
+.FilterBtn.active {
+    background-color: var(--text-main);
+    color: var(--bg-color);
+}
+
+.portfolio-item.hidden {
+    display: none;
+}
+
+.CenteredStack {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 70%;
+    margin: 0 auto;
+}
+
+.StackItem {
+    border-radius: 10px;
+    padding: 20px;
+}
+
+
+.TableOfContents::before {
+    content: '';
+    position: absolute;
+    top: -40px;
+    bottom: -40px;
+    left: -20px;
+    right: -100px;
+    z-index: -1;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    mask-image: radial-gradient(ellipse at left center, black 30%, transparent 80%);
+    -webkit-mask-image: radial-gradient(ellipse at left center, black 30%, transparent 80%);
+
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.TableOfContents:hover::before {
+    opacity: 1;
+}
+
+.SettingsBody {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+    overflow-y: auto !important;
+    padding: 60px 0;
+}
+
+.SettingsContainer {
+    width: 85%;
+    max-width: 800px;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: auto;
+}
+
+
+
+.SettingsGroup {
+    background-color: var(--panel-bg);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border: 1px solid var(--box-bg);
+}
+
+.SettingItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--box-bg);
+}
+
+.SettingItem:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.SettingInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.SettingName {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: var(--text-main);
+}
+
+.SettingDesc {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.SettingBtn {
+    padding: 10px 20px;
+    background-color: var(--box-bg);
+    color: var(--text-main);
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: none;
+    transition: opacity 0.2s;
+    font-size: 1rem;
+}
+
+.SettingBtn:hover {
+    opacity: 0.8;
+}
+
+.ReturnBtn {
+    padding: 12px 24px;
+    background-color: var(--panel-bg);
+    color: var(--text-main);
+    text-decoration: none;
+    border: 2px solid var(--box-bg);
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    transition: background-color 0.2s;
+}
+.ReturnBtn:hover {
+    background-color: var(--box-bg);
+}
+
+
+
+.BackButton {
+    width: fit-content;
+    margin-bottom: 20px;
+    position: sticky;
+    top: 5px;
+    z-index: 90;
+}
+
+.TableOfContents {
+    position: fixed;
+    left: 340px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 50;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+.TableOfContents.visible {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.TocLink {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-decoration: none;
+    color: var(--text-muted);
+    transition: color 0.3s ease;
+
+    font-size: 0.85rem;
+    line-height:1.5;
+    margin: 0;
+}
+
+.TocLine {
+    width: 20px;
+    height: 1px;
+    background-color: var(--text-muted);
+    transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.TocText {
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    white-space: nowrap;
+
+
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    line-height:1.5;
+    margin: 0;
+}
+
+.TableOfContents:hover .TocText {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.TocLink:hover .TocLine,
+.TocLink.active .TocLine {
+    width: 35px;
+    background-color: var(--text-main);
+}
+
+.TocLink:hover,
+.TocLink.active {
+    color: var(--text-main);
+}
+
+.SoftwareGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+    gap: 1rem;
+
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+
+
+
+.SoftwareCard {
+    min-height: 11rem;
+    height: auto;
+
+    border: 2px solid transparent;
+    background: linear-gradient(var(--panel-bg), var(--panel-bg)) padding-box,
+    var(--icon-gradient, var(--box-bg)) border-box;
+
+    border-radius: 10px;
+    padding: 16px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+    box-shadow 0.2s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+
+    .SoftwareCard:hover {
+        transform: translateY(-4px) scale(1.02);
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+        background: linear-gradient(var(--box-bg), var(--box-bg)) padding-box,
+        var(--icon-gradient, rgba(255, 255, 255, 0.2)) border-box;
+    }
+}
+
+.SoftwareContent {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.SoftwareName {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: var(--text-main, whitesmoke);
+    margin: 0;
+}
+
+.SoftwareDesc {
+
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    line-height:1.5;
+    margin: 0;
+
+
+}
+
+.SoftwareFooter {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    width: 100%;
+
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    line-height:1.5;
+    margin: 0;
+}
+
+.SoftwareExp {
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: var(--text-main, whitesmoke);
+    white-space: nowrap;
+}
+
+
+
+.SoftwareIcon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+
+    color: var(--text-main);
+
+    border: 2px solid transparent;
+
+    background: linear-gradient(var(--box-bg), var(--box-bg)) padding-box,
+    var(--icon-gradient, linear-gradient(135deg, var(--text-muted), transparent)) border-box;
+}
+
+.SoftwareIcon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+
+.DivTechStack {
+    display: flex;
+    gap: 8px;
+    padding: 10px 5px;
+    flex-wrap: wrap;
+}
+
+.DivTechStack .TechBadge:nth-child(2) {
+    position: relative;
+    margin-left: 16px;
+}
+
+.DivTechStack .TechBadge:nth-child(2)::before {
+    content: '';
+    position: absolute;
+    left: -12px;
+    top: 15%;
+    bottom: 15%;
+    width: 1px;
+    background-color: var(--text-muted);
+    opacity: 0.4;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .DivTechStack .TechBadge:nth-child(2):hover::before {
+        transform: scale(0.9259) translateY(1.85px);
+    }
+}
+
+.TechBadge.is-more {
+    cursor: pointer;
+    justify-content: center;
+    min-width: 2.4em;
+}
+
+.DivTechStack .TechBadge.TechBadge-hidden {
+    display: none;
+}
+
+.PortfolioVideo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+}
+
+.TechBadge {
+    --mouse-x: 50%;
+    --mouse-y: 50%;
+    --cursor-color: rgba(255, 255, 255, 0.15);
+
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-family: sans-serif;
+    font-weight: bold;
+    backdrop-filter: blur(4px);
+    background-color: var(--box-bg);
+    color: var(--text-main);
+    font-size: 0.85rem;
+    line-height: 1.5;
+    margin: 0;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.2s ease, border-color 0.2s ease;
+    backface-visibility: hidden;
+    transform: translateZ(0);
+    position: relative;
+    overflow: hidden;
+}
+
+.TechBadge::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle 22.5px at var(--mouse-x) var(--mouse-y), var(--cursor-color), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.TechBadge:hover::after {
+    opacity: 1;
+}
+
+.TechBadge > * {
+    position: relative;
+    z-index: 1;
+    transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+.TechBadge:hover > * {
+    color: #ffffff !important;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+}
+
+
+.LinkStack {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.LinkBadge {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-weight: bold;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    line-height:1.5;
+    margin: 0;
+
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: linear-gradient(135deg, rgba(30,30,30,0.9) 0%, rgba(50,50,50,0.8) 100%);
+
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.badge-highlight {
+    background: var(--text-main);
+    color: var(--bg-color);
+    border-color: var(--text-main);
+}
+
+
+.ToolRow {
+    background-color: var(--panel-bg);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--box-bg);
+    margin-bottom: 20px;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .ToolRow:hover {
+        background-color: var(--box-bg);
+        border-color: rgba(255, 255, 255, 0.1);
+    }
+}
+
+.ToolTop {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    cursor: pointer;
+}
+
+.ToolRow.reverse .ToolTop {
+    flex-direction: row-reverse;
+}
+
+.ToolImage {
+    width: 35%;
+    aspect-ratio: 16/9;
+    background-color: var(--bg-color);
+    border-radius: 8px;
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    color: var(--text-muted);
+}
+
+.ToolText {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.ToolText .PText {
+    margin: 0;
+}
+
+.ToolText .PTitle {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+
+.ExpandIcon {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    opacity: 0;
+    transition: transform 0.3s ease, opacity 0.2s ease;
+    display: flex;
+    align-items: center;
+}
+
+
+
+.BoldLabel {
+    font-weight: bold;
+    color: var(--text-main);
+    font-size: 1.1rem;
+    margin-right: 6px;
+}
+
+.ToolRow:hover .ExpandIcon,
+.ToolRow.expanded .ExpandIcon {
+    opacity: 1;
+}
+
+.ToolRow.expanded .ExpandIcon {
+    transform: rotate(180deg);
+}
+
+/*.ToolDetails {*/
+/*    display: none;*/
+/*    width: 100%;*/
+/*    margin-top: 20px;*/
+/*    padding-top: 20px;*/
+/*    border-top: 1px solid var(--box-bg);*/
+/*}*/
+
+.ToolDetails {
+    display: none;
+    width: 100%;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 2px solid var(--text-muted);
+    opacity: 0.7;
+    transition: border-color 0.2s ease, opacity 0.2s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .ToolRow:hover .ToolDetails {
+        border-top-color: var(--text-main);
+        opacity: 1;
+    }
+}
+
+.ToolRow.expanded .ToolDetails {
+    display: block;
+}
+
+
+.CompactRow {
+    padding: 12px 16px;
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.CompactRow .PText {
+    margin: 0;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .CompactRow:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .badge-highlight:hover {
+        box-shadow: 0 4px 12px var(--text-muted);
+    }
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .LinkBadge:hover {
+        transform: scale(1.02) translateY(-2px);
+    }
+}
+
+.LinkBadgeLeft {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.LinkBadgeMiddle {
+    flex-grow: 1;
+    text-align: center;
+    color: var(--bg-color);
+    font-weight: normal;
+    font-size: 0.85rem;
+    padding-left: 15px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+@media (hover: hover) and (pointer: fine) {
+    .TechBadge:hover {
+        transform: scale(1.08) translateY(-2px);
+    }
+}
+
+
+
+@media (min-width: 801px) {
+    .DivService {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+    }
+
+    .DivServiceTab {
+        display: contents;
+    }
+
+    .ButtonTab {
+        grid-column: 1;
+    }
+
+    .DivTabContent {
+        grid-column: 2;
+        grid-row: 1 / 99;
+    }
+
+
+
+    .TabSubtitle {
+        display: block;
+    }
+
+    .DivServiceTab.active .TabTriangle {
+        display: none;
+    }
+}
+
+.ExpImage {
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0;
+    background-color: var(--box-bg);
+    border-radius: 8px;
+
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    color: var(--text-muted);
+
+    overflow: hidden;
+}
+
+.ExpImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+.BlogGrid {
+    flex-grow: 1;
+    height: auto;
+    margin-bottom: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+    gap: 20px;
+    padding: 10px;
+    box-sizing: border-box;
+    align-content: start;
+}
+
+.WorkStack {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    width: 85%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 80px;
+}
+
+.HotLinkRow {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding-top: 15px;
+}
+
+.LandingSection {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-bottom: 0;
+}
+
+
+.SectionRight::-webkit-scrollbar-thumb {
+    background-color: var(--text-muted);
+    border-radius: 10px;
+}
+
+.SectionRight::-webkit-scrollbar-thumb:hover {
+    background-color: var(--text-main);
+}
+
+.BentoGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 85%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 80px;
+}
+
+.BentoTile {
+    background-color: var(--panel-bg);
+    border: 1px solid var(--box-bg);
+    border-radius: 16px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    overflow: hidden;
+    position: relative;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .BentoTile:hover {
+        transform: translateY(-4px);
+        border-color: rgba(255, 255, 255, 0.1);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    }
+}
+
+.BentoWide { grid-column: span 2; }
+.BentoTall { grid-row: span 2; }
+.BentoFull { grid-column: span 3; }
+
+@media (max-width: 1000px) {
+    .BentoGrid {
+        grid-template-columns: 1fr;
+    }
+    .BentoWide, .BentoTall, .BentoFull {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+}
+
+.CarouselWrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.CarouselTrack {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.CarouselSlide {
+    min-width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.CarouselBtn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: var(--panel-bg);
+    color: var(--text-main);
+    border: 1px solid var(--box-bg);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: none;
+    z-index: 10;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .CarouselBtn:hover {
+        background-color: var(--box-bg);
+        transform: translateY(-50%) scale(1.1);
+    }
+}
+
+.CarouselBtn.prev { left: 10px; }
+.CarouselBtn.next { right: 10px; }
+
+.CarouselDots {
+    position: absolute;
+    bottom: 12px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    z-index: 10;
+}
+
+.Dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--box-bg);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.Dot.active {
+    background-color: var(--text-main);
+    transform: scale(1.3);
+}
+
+.CoreStackList {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.BentoSplit {
+    grid-column: span 3;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+@media (max-width: 1000px) {
+    .BentoSplit {
+        grid-column: span 1;
+        grid-template-columns: 1fr;
+    }
+}
+
+.SettingControl {
+    width: 220px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+}
+
+select.SettingBtn {
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23FFFFFF%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.4-12.8z%22%2F%3E%3C%2Fsvg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px top 50%;
+    background-size: 10px auto;
+    text-align: left;
+}
+
+.SliderControl {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.RestoreBtn {
+    background-color: transparent;
+    border: 2px solid #ff4444;
+    color: #ff4444;
+    width: auto;
+    padding: 12px 40px;
+    align-self: center;
+    margin-top: 10px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .RestoreBtn:hover {
+        background-color: #ff4444;
+        color: white;
+    }
+}
+
+html[data-theme="light"] select.SettingBtn {
+    background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23000000%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.4-12.8z%22%2F%3E%3C%2Fsvg%3E");
+}
+
+@media (max-width: 800px) {
+
+    .DivMenuWrapper {
+        display: flex;
+        background-color: #191a1e;
+        position: fixed;
+        bottom: 30px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 200px;
+        height: 45px;
+        z-index: 20;
+        border-radius: 10px;
+        border: 2px solid lightgray;
+        overflow: hidden;
+    }
+
+    .DivMenuToggle, .DivMenuSettings, .DivMenuTheme {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: transparent;
+        background: var(--bg-color);
+        border: none;
+        color: var(--text-main);
+        cursor: pointer;
+        text-decoration: none;
+
+    }
+
+    .DivMenuTheme {
+        border-left: 2px solid lightgray;
+    }
+
+    .DivMenuSettings {
+        border-left: 2px solid lightgray;
+    }
+
+    .DivMenuSettings {
+        border-left: 2px solid lightgray;
+    }
+
+    .DivDualWrapper {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+
+
+    .SectionRight {
+        background-color: var(--bg-color);
+        width: 100vw;
+        padding-top: 40px;
+    }
+
+
+    .DivMenu {
+        display: block;
+        background-color: var(--bg-color);
+        position: fixed;
+        bottom: 30px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 150px;
+        height: 40px;
+        z-index: 20;
+        cursor: pointer;
+        border-radius: 10px;
+        border-style: solid;
+        border-color: lightgray;
+    }
+
+
+    .DivGrid
+    {
+        grid-template-columns: 1fr;
+    }
+
+    body.no-scroll
+    {
+        overflow: hidden;
+    }
+
+    .CenteredStack {
+        width: 100%;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+    .TableOfContents {
+        display: none;
+    }
+
+    .ExpImage {
+        display: none;
+    }
+
+    .SettingItem {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+    }
+
+    .SettingInfo {
+        align-items: flex-start;
+    }
+
+    .SettingControl {
+        width: 100% !important;
+    }
+
+    html[data-lefty="true"] .SettingItem {
+        text-align: right;
+    }
+
+    html[data-lefty="true"] .SettingInfo {
+        align-items: flex-end;
+    }
+
+    .SettingsContainer {
+        width: 95%;
+        padding: 15px;
+    }
+
+
+    .SettingItem,
+    html[data-lefty="true"] .SettingItem {
+        flex-direction: column !important;
+        align-items: stretch !important;
+    }
+
+
+    .CarouselSlide a {
+        flex-direction: column !important;
+    }
+
+    .CarouselSlide a > div {
+        width: 100% !important;
+    }
+
+    .CarouselSlide a > div:first-child {
+        min-height: 200px;
+    }
+
+    .CarouselSlide a > div:last-child {
+        padding: 24px 20px !important;
+    }
+}
+
+
+
+.JumpCard {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--panel-bg);
+    padding: 20px 25px;
+    border-radius: 12px;
+    border: 1px solid var(--box-bg);
+    margin: 15px 0 10px 0;
+    text-decoration: none;
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    cursor: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .JumpCard:hover {
+        transform: translateY(-4px);
+        background-color: var(--box-bg);
+        border-color: rgba(255, 255, 255, 0.15);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    }
+}
+
+.JumpCardLeft {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.JumpCardIcon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background-color: var(--bg-color);
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    color: var(--text-main);
+}
+
+.JumpCardText {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.JumpCardText .PTitle2 { font-size: 1.3rem; }
+
+.JumpCardRight {
+    color: var(--text-muted);
+    font-size: 1.2rem;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.JumpCard:hover .JumpCardRight {
+    transform: translateY(4px);
+    color: var(--text-main);
+}
+
+.ExperienceList {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 15px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.ExperienceList li {
+    color: var(--text-main);
+    font-size: 1.0rem;
+    line-height: 1.6;
+}
